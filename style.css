@@ -1,0 +1,63 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.child1 {
+  background-color: blue;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  gap: 20px; animation: move 1s ease-in-out infinite alternate 0s;
+}
+.child2 {
+  background-color: red;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  gap: 20px;
+  animation: move 1s ease-in-out infinite alternate 0.25s;
+}
+.child3 {
+  background-color: yellow;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  gap: 20px;
+  animation: move 1s ease-in-out infinite alternate 0.5s;
+}
+.child4 {
+  background-color: green;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  gap: 20px;
+  animation: move 1s ease-in-out infinite alternate 0.75s;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  height: 100vh;
+  align-items: center;
+  /* transform: translateY(0); */
+}
+@keyframes move {
+    0%{
+        transform: translateY(0px);
+    }
+    100%{
+        transform: translateY(10px); 
+    }
+    
+}
+
+
+
+
